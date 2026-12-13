@@ -1,0 +1,119 @@
+{
+ "layout": "float32 little endian x, y, z in Blender metres, rx, ry, rz Euler radians",
+ "groups": [
+  {
+   "name": "丸瓦_上重",
+   "proto": "原型_丸瓦形状",
+   "count": 10920,
+   "offset": 0,
+   "collection": "11_瓦_上重",
+   "jp": "丸瓦（上重・本瓦葺・10920 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:丸瓦_上重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "丸瓦_下重",
+   "proto": "原型_丸瓦形状",
+   "count": 6234,
+   "offset": 10920,
+   "collection": "11_瓦_下重",
+   "jp": "丸瓦（下重・本瓦葺・6234 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:丸瓦_下重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "平瓦_上重",
+   "proto": "原型_平瓦形状",
+   "count": 10859,
+   "offset": 17154,
+   "collection": "11_瓦_上重",
+   "jp": "平瓦（上重・本瓦葺・10859 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:平瓦_上重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "平瓦_下重",
+   "proto": "原型_平瓦形状",
+   "count": 6233,
+   "offset": 28013,
+   "collection": "11_瓦_下重",
+   "jp": "平瓦（下重・本瓦葺・6233 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:平瓦_下重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "軒丸瓦_上重",
+   "proto": "原型_軒丸瓦形状",
+   "count": 332,
+   "offset": 34246,
+   "collection": "11_瓦_上重",
+   "jp": "軒丸瓦（上重・本瓦葺・332 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:軒丸瓦_上重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "軒丸瓦_下重",
+   "proto": "原型_軒丸瓦形状",
+   "count": 324,
+   "offset": 34578,
+   "collection": "11_瓦_下重",
+   "jp": "軒丸瓦（下重・本瓦葺・324 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:軒丸瓦_下重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "軒平瓦_上重",
+   "proto": "原型_軒平瓦形状",
+   "count": 328,
+   "offset": 34902,
+   "collection": "11_瓦_上重",
+   "jp": "軒平瓦（上重・本瓦葺・328 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:軒平瓦_上重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  },
+  {
+   "name": "軒平瓦_下重",
+   "proto": "原型_軒平瓦形状",
+   "count": 328,
+   "offset": 35230,
+   "collection": "11_瓦_下重",
+   "jp": "軒平瓦（下重・本瓦葺・328 枚）",
+   "src": "本瓦葺（公式）・修理要録 図版5–8。個々の寸法・葺足・割付は推定（D）",
+   "idPrefix": "瓦:軒平瓦_下重:",
+   "firstID": 1,
+   "transform": "Blender intrinsic local rotations = Rz(rz) Ry(ry) Rx(rx) on column vectors"
+  }
+ ],
+ "addresses": {
+  "file": "tile_addresses.bin",
+  "strideBytes": 6,
+  "type": "signed int16 little-endian",
+  "fields": [
+   "face",
+   "lane",
+   "course"
+  ],
+  "faces": [
+   "south",
+   "north",
+   "east",
+   "west"
+  ],
+  "course0": "eave",
+  "lane": "signed half tile pitch"
+ }
+}

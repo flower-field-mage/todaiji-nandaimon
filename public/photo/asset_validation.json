@@ -1,0 +1,950 @@
+{
+  "profiles": {
+    "high": {
+      "decoded": true,
+      "validatedComponentNodes": 10632,
+      "validComponentBounds": 10632,
+      "throughColumns": 18,
+      "columnLengthRange_m": [
+        19.058,
+        19.058
+      ],
+      "columnGrid": [
+        6,
+        6,
+        6
+      ],
+      "maximumComponentElevation_m": 25.459999473793058,
+      "maximumInstancedTileElevation_m": null,
+      "plinthSurfaceElevation_m": 0,
+      "measuredHeightAbovePlinth_m": 25.459999473793058,
+      "deviationFrom25_46m": -5.262069429079475e-7,
+      "within5mmOfRecordedHeight": true,
+      "highestMember": "大棟_冠瓦_001",
+      "maximumTilePositionError_m": 0,
+      "maximumTileBasisDeviation": 0,
+      "embeddedTileInstances": 0,
+      "instanceAttributes": [],
+      "requiredExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_texture_basisu"
+      ],
+      "textureInfo": {
+        "wood_red_color": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "sRGB"
+        },
+        "wood_red_normal": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "linear"
+        },
+        "wood_red_orm": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "wood_end_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_end_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_end_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_grey_color": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "sRGB"
+        },
+        "wood_grey_normal": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "wood_grey_orm": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "stone_color": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "stone_normal": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "stone_orm": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "iron_color": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "iron_normal": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "iron_orm": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "mesh_wire_cell": {
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "transfer": "sRGB"
+        },
+        "board_color": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "sRGB"
+        },
+        "board_normal": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "board_orm": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "authored_011638293c": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "tile_color": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "tile_normal": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "tile_orm": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "ground_color": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "ground_normal": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "ground_orm": {
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "plaster_color": {
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "plaster_normal": {
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "plaster_orm": {
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "transfer": "linear"
+        },
+        "authored_ccc879ab5a": {
+          "width": 1032,
+          "height": 360,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "wood_col_color": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "sRGB"
+        },
+        "wood_col_normal": {
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "transfer": "linear"
+        },
+        "wood_col_orm": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "linear"
+        }
+      }
+    },
+    "std": {
+      "decoded": true,
+      "validatedComponentNodes": 10632,
+      "validComponentBounds": 10632,
+      "throughColumns": 18,
+      "columnLengthRange_m": [
+        19.058,
+        19.058
+      ],
+      "columnGrid": [
+        6,
+        6,
+        6
+      ],
+      "maximumComponentElevation_m": 25.459999473793058,
+      "maximumInstancedTileElevation_m": null,
+      "plinthSurfaceElevation_m": 0,
+      "measuredHeightAbovePlinth_m": 25.459999473793058,
+      "deviationFrom25_46m": -5.262069429079475e-7,
+      "within5mmOfRecordedHeight": true,
+      "highestMember": "大棟_冠瓦_001",
+      "maximumTilePositionError_m": 0,
+      "maximumTileBasisDeviation": 0,
+      "embeddedTileInstances": 0,
+      "instanceAttributes": [],
+      "requiredExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_texture_basisu"
+      ],
+      "textureInfo": {
+        "wood_red_color": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "wood_red_normal": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_red_orm": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_end_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_end_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_end_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_grey_color": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "wood_grey_normal": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_grey_orm": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "stone_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "stone_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "stone_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "iron_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "iron_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "iron_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "mesh_wire_cell": {
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "transfer": "sRGB"
+        },
+        "board_color": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "board_normal": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "board_orm": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "authored_011638293c": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "tile_color": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "tile_normal": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "tile_orm": {
+          "width": 256,
+          "height": 384,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "ground_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "ground_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "ground_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "plaster_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "plaster_normal": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "plaster_orm": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "authored_ccc879ab5a": {
+          "width": 1024,
+          "height": 356,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "wood_col_color": {
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "transfer": "sRGB"
+        },
+        "wood_col_normal": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        },
+        "wood_col_orm": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "linear"
+        }
+      }
+    },
+    "light": {
+      "decoded": true,
+      "validatedComponentNodes": 10632,
+      "validComponentBounds": 10632,
+      "throughColumns": 18,
+      "columnLengthRange_m": [
+        19.058,
+        19.058
+      ],
+      "columnGrid": [
+        6,
+        6,
+        6
+      ],
+      "maximumComponentElevation_m": 25.459999473793058,
+      "maximumInstancedTileElevation_m": null,
+      "plinthSurfaceElevation_m": 0,
+      "measuredHeightAbovePlinth_m": 25.459999473793058,
+      "deviationFrom25_46m": -5.262069429079475e-7,
+      "within5mmOfRecordedHeight": true,
+      "highestMember": "大棟_冠瓦_001",
+      "maximumTilePositionError_m": 0,
+      "maximumTileBasisDeviation": 0,
+      "embeddedTileInstances": 0,
+      "instanceAttributes": [],
+      "requiredExtensions": [
+        "EXT_meshopt_compression",
+        "KHR_texture_basisu"
+      ],
+      "textureInfo": {
+        "wood_red_color": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_red_normal": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_red_orm": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_end_color": {
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_end_normal": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_end_orm": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_grey_color": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_grey_normal": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_grey_orm": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "stone_color": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "stone_normal": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "stone_orm": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "iron_color": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "iron_normal": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "iron_orm": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "mesh_wire_cell": {
+          "width": 128,
+          "height": 128,
+          "levels": 8,
+          "transfer": "sRGB"
+        },
+        "board_color": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "board_normal": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "board_orm": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "authored_011638293c": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "tile_color": {
+          "width": 172,
+          "height": 256,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "tile_normal": {
+          "width": 172,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "tile_orm": {
+          "width": 172,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "ground_color": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "ground_normal": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "ground_orm": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "plaster_color": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "sRGB"
+        },
+        "plaster_normal": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "plaster_orm": {
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "authored_ccc879ab5a": {
+          "width": 512,
+          "height": 180,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_col_color": {
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "transfer": "sRGB"
+        },
+        "wood_col_normal": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        },
+        "wood_col_orm": {
+          "width": 256,
+          "height": 128,
+          "levels": 9,
+          "transfer": "linear"
+        }
+      }
+    }
+  },
+  "standalone": {
+    "decoded": true,
+    "validatedComponentNodes": 10631,
+    "validComponentBounds": 10631,
+    "throughColumns": 18,
+    "columnLengthRange_m": [
+      19.058,
+      19.058
+    ],
+    "columnGrid": [
+      6,
+      6,
+      6
+    ],
+    "maximumComponentElevation_m": 25.459999473793058,
+    "maximumInstancedTileElevation_m": 25.165043442591305,
+    "plinthSurfaceElevation_m": 0,
+    "measuredHeightAbovePlinth_m": 25.459999473793058,
+    "deviationFrom25_46m": -5.262069429079475e-7,
+    "within5mmOfRecordedHeight": true,
+    "highestMember": "大棟_冠瓦_001",
+    "maximumTilePositionError_m": 0,
+    "maximumTileBasisDeviation": 1.205402900217421e-7,
+    "embeddedTileInstances": 35558,
+    "instanceAttributes": [
+      "TRANSLATION",
+      "ROTATION",
+      "_ID",
+      "_FACE",
+      "_LANE",
+      "_COURSE"
+    ],
+    "requiredExtensions": [
+      "EXT_mesh_gpu_instancing",
+      "EXT_meshopt_compression",
+      "KHR_texture_basisu"
+    ],
+    "textureInfo": {
+      "wood_red_color": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "sRGB"
+      },
+      "wood_red_normal": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "linear"
+      },
+      "wood_red_orm": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "wood_end_color": {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "transfer": "sRGB"
+      },
+      "wood_end_normal": {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "wood_end_orm": {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "wood_grey_color": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "sRGB"
+      },
+      "wood_grey_normal": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "wood_grey_orm": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "stone_color": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "sRGB"
+      },
+      "stone_normal": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "stone_orm": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "iron_color": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "sRGB"
+      },
+      "iron_normal": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "iron_orm": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "mesh_wire_cell": {
+        "width": 128,
+        "height": 128,
+        "levels": 8,
+        "transfer": "sRGB"
+      },
+      "board_color": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "sRGB"
+      },
+      "board_normal": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "board_orm": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "authored_011638293c": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "sRGB"
+      },
+      "tile_color": {
+        "width": 256,
+        "height": 384,
+        "levels": 9,
+        "transfer": "sRGB"
+      },
+      "tile_normal": {
+        "width": 256,
+        "height": 384,
+        "levels": 9,
+        "transfer": "linear"
+      },
+      "tile_orm": {
+        "width": 256,
+        "height": 384,
+        "levels": 9,
+        "transfer": "linear"
+      },
+      "ground_color": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "sRGB"
+      },
+      "ground_normal": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "ground_orm": {
+        "width": 768,
+        "height": 768,
+        "levels": 10,
+        "transfer": "linear"
+      },
+      "plaster_color": {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "transfer": "sRGB"
+      },
+      "plaster_normal": {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "plaster_orm": {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "transfer": "linear"
+      },
+      "authored_ccc879ab5a": {
+        "width": 1032,
+        "height": 360,
+        "levels": 11,
+        "transfer": "sRGB"
+      },
+      "wood_col_color": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "sRGB"
+      },
+      "wood_col_normal": {
+        "width": 2048,
+        "height": 1024,
+        "levels": 12,
+        "transfer": "linear"
+      },
+      "wood_col_orm": {
+        "width": 1024,
+        "height": 512,
+        "levels": 11,
+        "transfer": "linear"
+      }
+    }
+  },
+  "sourceCoreValidator": {
+    "tool": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "findings": []
+  },
+  "ceramicLODs": {
+    "tile_lod.glb": {
+      "errors": 0,
+      "warnings": 0,
+      "prototypes": 4
+    },
+    "tile_distant.glb": {
+      "errors": 0,
+      "warnings": 0,
+      "prototypes": 4
+    }
+  }
+}

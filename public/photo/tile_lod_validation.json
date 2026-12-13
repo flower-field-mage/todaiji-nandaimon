@@ -1,0 +1,133 @@
+{
+  "projection": "Independent orthographic opaque-triangle masks, 192 px per ceramic piece. Distances include rasterisation uncertainty of about one pixel. All six projections share the full-resolution framing.",
+  "profiles": {
+    "原型_丸瓦形状": {
+      "front": {
+        "silhouetteIoU": 0.9227,
+        "maxProjectedOutlineDistance_m": 0.0029,
+        "maxOutlinePxAt4px": 0.0667
+      },
+      "side": {
+        "silhouetteIoU": 0.9747,
+        "maxProjectedOutlineDistance_m": 0.00422,
+        "maxOutlinePxAt4px": 0.0444
+      },
+      "top": {
+        "silhouetteIoU": 0.9999,
+        "maxProjectedOutlineDistance_m": 0.00211,
+        "maxOutlinePxAt4px": 0.0222
+      },
+      "raking": {
+        "silhouetteIoU": 0.9628,
+        "maxProjectedOutlineDistance_m": 0.00467,
+        "maxOutlinePxAt4px": 0.0629
+      },
+      "oblique": {
+        "silhouetteIoU": 0.9838,
+        "maxProjectedOutlineDistance_m": 0.00594,
+        "maxOutlinePxAt4px": 0.0629
+      },
+      "underside": {
+        "silhouetteIoU": 0.9811,
+        "maxProjectedOutlineDistance_m": 0.00504,
+        "maxOutlinePxAt4px": 0.0497
+      }
+    },
+    "原型_平瓦形状": {
+      "front": {
+        "silhouetteIoU": 0.9236,
+        "maxProjectedOutlineDistance_m": 0.00667,
+        "maxOutlinePxAt4px": 0.0667
+      },
+      "side": {
+        "silhouetteIoU": 0.9146,
+        "maxProjectedOutlineDistance_m": 0.007,
+        "maxOutlinePxAt4px": 0.0667
+      },
+      "top": {
+        "silhouetteIoU": 0.9986,
+        "maxProjectedOutlineDistance_m": 0.00467,
+        "maxOutlinePxAt4px": 0.0444
+      },
+      "raking": {
+        "silhouetteIoU": 0.9823,
+        "maxProjectedOutlineDistance_m": 0.00296,
+        "maxOutlinePxAt4px": 0.0222
+      },
+      "oblique": {
+        "silhouetteIoU": 0.9924,
+        "maxProjectedOutlineDistance_m": 0.0032,
+        "maxOutlinePxAt4px": 0.0222
+      },
+      "underside": {
+        "silhouetteIoU": 0.9885,
+        "maxProjectedOutlineDistance_m": 0.00626,
+        "maxOutlinePxAt4px": 0.0444
+      }
+    },
+    "原型_軒丸瓦形状": {
+      "front": {
+        "silhouetteIoU": 0.9745,
+        "maxProjectedOutlineDistance_m": 0.00343,
+        "maxOutlinePxAt4px": 0.0667
+      },
+      "side": {
+        "silhouetteIoU": 0.9612,
+        "maxProjectedOutlineDistance_m": 0.0066,
+        "maxOutlinePxAt4px": 0.0667
+      },
+      "top": {
+        "silhouetteIoU": 0.9951,
+        "maxProjectedOutlineDistance_m": 0.0022,
+        "maxOutlinePxAt4px": 0.0222
+      },
+      "raking": {
+        "silhouetteIoU": 0.9574,
+        "maxProjectedOutlineDistance_m": 0.01126,
+        "maxOutlinePxAt4px": 0.1423
+      },
+      "oblique": {
+        "silhouetteIoU": 0.962,
+        "maxProjectedOutlineDistance_m": 0.01253,
+        "maxOutlinePxAt4px": 0.1257
+      },
+      "underside": {
+        "silhouetteIoU": 0.9626,
+        "maxProjectedOutlineDistance_m": 0.00976,
+        "maxOutlinePxAt4px": 0.0916
+      }
+    },
+    "原型_軒平瓦形状": {
+      "front": {
+        "silhouetteIoU": 0.9043,
+        "maxProjectedOutlineDistance_m": 0.01111,
+        "maxOutlinePxAt4px": 0.1111
+      },
+      "side": {
+        "silhouetteIoU": 0.9709,
+        "maxProjectedOutlineDistance_m": 0.00665,
+        "maxOutlinePxAt4px": 0.0629
+      },
+      "top": {
+        "silhouetteIoU": 0.993,
+        "maxProjectedOutlineDistance_m": 0.0047,
+        "maxOutlinePxAt4px": 0.0444
+      },
+      "raking": {
+        "silhouetteIoU": 0.974,
+        "maxProjectedOutlineDistance_m": 0.00593,
+        "maxOutlinePxAt4px": 0.0444
+      },
+      "oblique": {
+        "silhouetteIoU": 0.9882,
+        "maxProjectedOutlineDistance_m": 0.00454,
+        "maxOutlinePxAt4px": 0.0314
+      },
+      "underside": {
+        "silhouetteIoU": 0.9899,
+        "maxProjectedOutlineDistance_m": 0.00703,
+        "maxOutlinePxAt4px": 0.0497
+      }
+    }
+  }
+}

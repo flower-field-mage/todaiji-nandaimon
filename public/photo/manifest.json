@@ -1,0 +1,126 @@
+{
+  "objects": 10632,
+  "uniqueMeshes": 2718,
+  "categories": {
+    "07_通肘木・桁_上重": 20,
+    "07_通肘木・桁_下重": 20,
+    "08_虹梁・束": 91,
+    "06_斗_下重": 668,
+    "06_斗_上重": 692,
+    "05_挿肘木_下重": 160,
+    "05_挿肘木_上重": 190,
+    "00_基壇": 116,
+    "13_壁・連子・板壁": 306,
+    "09_垂木_上重": 302,
+    "09_垂木_下重": 200,
+    "12_棟・鬼瓦": 6384,
+    "14_扁額": 3,
+    "02_柱": 18,
+    "04_貫": 202,
+    "01_礎石": 18,
+    "10_野地・軒付": 1134,
+    "03_鉄帯": 108
+  },
+  "tiles": 35558,
+  "bakedAmbientMethod": "16 cosine-weighted rays up to 2.5 m against assembled opaque architecture at 18 cm cache spacing. Vertex color holds a conservative accessibility term for unique structural surfaces.",
+  "ambientSurfaceSamples": 175393,
+  "units": "m",
+  "coordinateSystem": "glTF Y-up, X east, Z south",
+  "profiles": {
+    "high": {
+      "file": "nandaimon_high.glb",
+      "bytes": 31617672,
+      "componentNodes": 10632,
+      "throughColumns": 18,
+      "tileInstances": 35558,
+      "uniqueMeshes": 2718,
+      "partTriangles": 949810,
+      "tileTriangles": 5794656,
+      "trianglesPerTilePrototype": {
+        "原型_丸瓦形状": 216,
+        "原型_平瓦形状": 92,
+        "原型_軒丸瓦形状": 604,
+        "原型_軒平瓦形状": 184
+      },
+      "textureCount": 33,
+      "maximumTexturePx": 2048
+    },
+    "std": {
+      "file": "nandaimon_std.glb",
+      "bytes": 22626468,
+      "componentNodes": 10632,
+      "throughColumns": 18,
+      "tileInstances": 35558,
+      "uniqueMeshes": 2718,
+      "partTriangles": 944506,
+      "tileTriangles": 3333540,
+      "trianglesPerTilePrototype": {
+        "原型_丸瓦形状": 130,
+        "原型_平瓦形状": 40,
+        "原型_軒丸瓦形状": 502,
+        "原型_軒平瓦形状": 138
+      },
+      "textureCount": 33,
+      "maximumTexturePx": 1024
+    },
+    "light": {
+      "file": "nandaimon_light.glb",
+      "bytes": 20368576,
+      "componentNodes": 10632,
+      "throughColumns": 18,
+      "tileInstances": 35558,
+      "uniqueMeshes": 2718,
+      "partTriangles": 941906,
+      "tileTriangles": 1992408,
+      "trianglesPerTilePrototype": {
+        "原型_丸瓦形状": 64,
+        "原型_平瓦形状": 30,
+        "原型_軒丸瓦形状": 452,
+        "原型_軒平瓦形状": 130
+      },
+      "textureCount": 33,
+      "maximumTexturePx": 512
+    }
+  },
+  "standalone": {
+    "file": "nandaimon_complete.glb",
+    "bytes": 32283700,
+    "tileInstances": 35558,
+    "embedded": true,
+    "extensions": [
+      "KHR_texture_basisu",
+      "EXT_meshopt_compression",
+      "EXT_mesh_gpu_instancing"
+    ]
+  },
+  "distantTiles": {
+    "file": "tile_lod.glb",
+    "bytes": 19280,
+    "trianglesPerTilePrototype": {
+      "原型_丸瓦形状": 102,
+      "原型_平瓦形状": 30,
+      "原型_軒丸瓦形状": 138,
+      "原型_軒平瓦形状": 72
+    },
+    "normalizedMeshoptError": {
+      "原型_丸瓦形状": 0.011641145683825016,
+      "原型_平瓦形状": 0.009945827536284924,
+      "原型_軒丸瓦形状": 0.0184068214148283,
+      "原型_軒平瓦形状": 0.008960423991084099
+    },
+    "method": "position-welded simplification; nearest source split normal and UV retained per face corner"
+  },
+  "veryDistantTiles": {
+    "file": "tile_distant.glb",
+    "bytes": 8916,
+    "maximumProjectedExtentPx": 4,
+    "trianglesPerTilePrototype": {
+      "原型_丸瓦形状": 24,
+      "原型_平瓦形状": 20,
+      "原型_軒丸瓦形状": 24,
+      "原型_軒平瓦形状": 24
+    },
+    "maximumSilhouetteDeviationAtSwitchPx": 0.2393,
+    "maximumEnvelopeDisplacement_m": 0.0
+  }
+}

@@ -1,0 +1,176 @@
+{
+ "counts": {
+  "parts": 954,
+  "groups": 69,
+  "connections": 3115,
+  "byType": {
+   "kidan": 1,
+   "soseki": 18,
+   "hashira": 18,
+   "nuki": 27,
+   "toorihijiki": 48,
+   "sashihijiki": 216,
+   "makito": 216,
+   "gangyo": 8,
+   "ukegeta": 4,
+   "sumigi": 8,
+   "taruki": 256,
+   "ogidaruki": 64,
+   "hanakakushi": 8,
+   "yane": 8,
+   "kudarimune": 8,
+   "daikoryo": 6,
+   "hirazuka": 12,
+   "gawageta": 4,
+   "heishizuka": 12,
+   "munazuka": 6,
+   "moya": 2,
+   "munagi": 1,
+   "tsuma": 2,
+   "omune": 1
+  },
+  "joints": {
+   "embedded": 18,
+   "seated": 552,
+   "bearing": 1513,
+   "halved": 72,
+   "mortise": 234,
+   "butt": 402,
+   "through": 324
+  },
+  "ms": 331,
+  "sweepSteps": 30108,
+  "broadphasePairs": 4279
+ },
+ "checks": [
+  {
+   "name": "柱18本・桁行五間・梁行二間",
+   "pass": true,
+   "detail": "柱 18 本"
+  },
+  {
+   "name": "総高 25.46 m（基壇上面から大棟頂部）",
+   "pass": true,
+   "detail": "最高点 25460.0 mm"
+  },
+  {
+   "name": "柱長 19.058 m",
+   "pass": true,
+   "detail": "19058 mm"
+  },
+  {
+   "name": "上重・下重の挿肘木は各6段",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "静的な重なり：仕口規則外 0 件",
+   "pass": true,
+   "detail": "0 件"
+  },
+  {
+   "name": "分解経路の干渉 0 件",
+   "pass": true,
+   "detail": "0 件"
+  },
+  {
+   "name": "接合のない浮いた部材 0 件",
+   "pass": true,
+   "detail": "0 件"
+  },
+  {
+   "name": "組立順で支持を失う部材 0 件",
+   "pass": true,
+   "detail": "0 件 "
+  },
+  {
+   "name": "全部材から基壇まで荷重経路がたどれる",
+   "pass": true,
+   "detail": "たどれない部材 0 件 "
+  },
+  {
+   "name": "全部材に確度 A〜D",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "全種別に日本語・英語の名称と解説",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "全部材に取り外し方向（単位ベクトル）と距離",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "負例1：柱を先に抜くと貫・肘木・虹梁に当たる",
+   "pass": true,
+   "detail": "702 件検出"
+  },
+  {
+   "name": "負例2：貫を真上に抜くと柱に当たる",
+   "pass": true,
+   "detail": "6 件検出"
+  },
+  {
+   "name": "負例3：規則にない重なり（母屋×貫）を検出",
+   "pass": true,
+   "detail": "1 件検出"
+  },
+  {
+   "name": "尺換算（1尺＝303.03 mm）",
+   "pass": true,
+   "detail": "18 尺 / 25.460 m"
+  },
+  {
+   "name": "CSV：BOM 付き UTF-8、行数＝部材数＋見出し",
+   "pass": true,
+   "detail": "955 行"
+  },
+  {
+   "name": "GLB：glTF 2.0、部材ごとに 1 ノード",
+   "pass": true,
+   "detail": "1.11 MB、メッシュノード 954"
+  },
+  {
+   "name": "部材別 GLB の ZIP",
+   "pass": true,
+   "detail": "3.46 MB"
+  }
+ ],
+ "dims": {
+  "X": 14500,
+  "Z": 5400,
+  "bayX": 5800,
+  "bayZ": 5400,
+  "nx": 5,
+  "nz": 2,
+  "colBot": 100,
+  "colTop": 19158,
+  "H": 25460,
+  "yr": 24560,
+  "ye": 17829.9,
+  "Xe": 19955,
+  "Ze": 10855,
+  "Xg": 14527.5,
+  "Zg": 5427.5,
+  "yg": 21194.95,
+  "ku": 0.62,
+  "kl": 0.5,
+  "El": 5455,
+  "Eu": 5455,
+  "eL": 10722.5,
+  "wallH": 13200,
+  "baseU": 14431.414731262415,
+  "baseL": 7602.671842700025,
+  "purlinTopU": 18410.414731262415,
+  "purlinTopL": 11101.671842700025,
+  "pU": 3660,
+  "pL": 3660,
+  "colDb": 1000,
+  "colDt": 850,
+  "platformMargin": 6000,
+  "platformHeight": 600
+ }
+}

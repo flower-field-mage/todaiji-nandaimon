@@ -1,0 +1,1030 @@
+{
+ "surveys": [
+  {
+   "title": "東大寺",
+   "url": "https://www.todaiji.or.jp/information/nandaimon/",
+   "use": "25.46 m above the plinth, 18 continuous posts of length 19.058 m."
+  },
+  {
+   "title": "文化庁",
+   "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2435",
+   "use": "Five bays, three passages, two storeys, irimoya, hongawarabuki."
+  },
+  {
+   "title": "東京大学 00422",
+   "url": "https://www.history.arch.t.u-tokyo.ac.jp/db/japanresearch/item.php?id=00422",
+   "use": "Digitised upper bracket stations, arm lengths and upper transverse roof frame. Linked, original not redistributed."
+  },
+  {
+   "title": "東京大学 Digital Archive",
+   "url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/1fd839b8-6e09-1460-4a0e-55211f99698f",
+   "use": "Catalogue record for upper bracket and roof-frame drawing."
+  },
+  {
+   "title": "林・清水 2021",
+   "url": "https://doi.org/10.3130/aija.86.595",
+   "use": "Fig. 6 grid; crosspiece-hole observations, wedges, levels and hypothesised assembly."
+  },
+  {
+   "title": "池・鈴木・片岡 1993",
+   "url": "https://doi.org/10.3130/aijax.453.0_127",
+   "use": "Arm and crosspiece profiles, transverse roof outline and inferred joints."
+  },
+  {
+   "title": "東大寺南大門史及昭和修理要録, 1930",
+   "url": "https://commons.wikimedia.org/wiki/File:CNTS-00047690090_%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%80%E5%8F%B2_-_%E5%B9%B7(%E5%8F%8A)%E6%98%AD%E5%92%8C%E4%BF%AE%E7%90%86%E8%A6%81%E9%8C%84.pdf",
+   "use": "133-page original; plates of both storeys, plan, eaves, section, finished elevation and historic details."
+  },
+  {
+   "title": "Kaneko Lab, 2023",
+   "url": "https://knekoken.github.io/blog/en/posts/2023-06-09-4ec540.html",
+   "use": "333 ground photographs; roof not imaged, no verified metric scale or member segmentation. Inspected as reference only."
+  },
+  {
+   "title": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Nandaimon,_Todaiji",
+   "use": "Whole-building photographs. Per-image attribution follows."
+  },
+  {
+   "title": "Wikimedia Commons details",
+   "url": "https://commons.wikimedia.org/wiki/Category:Details_of_the_Nandaimon,_Todaiji",
+   "use": "Joinery and material photographs."
+  }
+ ],
+ "photographs": [
+  {
+   "id": "c01",
+   "path": "reference/front/c01.jpg",
+   "caption": "南正面轴线，阴天，松树遮挡两端",
+   "orientation": "正南",
+   "observed_features": "五间柱网与大小屋脊，脊两端上翘，底层贯穿后方视通。",
+   "title": "Nandaimon front 2022.png",
+   "author": "Photos of Japan",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Nandaimon_front_2022.png",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nandaimon_front_2022.png",
+   "original_px": [
+    5404,
+    3597
+   ],
+   "local_px": [
+    2560,
+    1704
+   ],
+   "sha256": "e0c1fdf3f3daf6f2389f2a794502e7e302fcf97aae437655754650c5a78deebe",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2022-07-26",
+   "camera_model": "",
+   "actual_focal_exif": "",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c01.json",
+   "status": "有留出特征点的影像配准；地面眼高和有效焦距有先验",
+   "metric_reliable": true
+  },
+  {
+   "id": "c02",
+   "path": "reference/back/c02.jpg",
+   "caption": "北侧全立面，近北轴、西侧略近",
+   "orientation": "近北正面",
+   "observed_features": "阳光逆射，中心看得见远排最低可见贯；西侧端部有灯杆和树遮挡。",
+   "title": "Nandaimon back 2022.png",
+   "author": "Photos of Japan",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Nandaimon_back_2022.png",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Nandaimon_back_2022.png",
+   "original_px": [
+    5600,
+    3728
+   ],
+   "local_px": [
+    2560,
+    1704
+   ],
+   "sha256": "dbae66af9963ad9a7da006c3df6c7cec23ccfa96b685882355c7ac8bae11b278",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2022-07-26",
+   "camera_model": "",
+   "actual_focal_exif": "",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c02.json",
+   "status": "有留出特征点的影像配准；地面眼高和有效焦距有先验",
+   "metric_reliable": true
+  },
+  {
+   "id": "c04",
+   "path": "reference/front/c04.jpg",
+   "caption": "南正面远景，仪式人群遮住柱脚",
+   "orientation": "南正面",
+   "observed_features": "中央匾额、上重檐与屋脊线；远摄轴线不适于判读深度。",
+   "title": "Nara Todai-ji Nandai-mon South Side 3.jpg",
+   "author": "Zairon",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_South_Side_3.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nara_Todai-ji_Nandai-mon_South_Side_3.jpg",
+   "original_px": [
+    4538,
+    3803
+   ],
+   "local_px": [
+    2560,
+    2145
+   ],
+   "sha256": "cc906f43336b779bb9b643d4f72e5cedf5132458872fffdd37a897755441062d",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2023-10-17 14:19:31",
+   "camera_model": "DC-G91",
+   "actual_focal_exif": "260/10",
+   "equivalent_35_mm_exif": "52",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c04.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c05",
+   "path": "reference/front/c05.jpg",
+   "caption": "南正面裁切，仪式、人群及匾额",
+   "orientation": "南正面",
+   "observed_features": "柱头层次、中央匾额与横贯的明度变化。",
+   "title": "Nara Todai-ji Nandai-mon South Side 5.jpg",
+   "author": "Zairon",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_South_Side_5.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nara_Todai-ji_Nandai-mon_South_Side_5.jpg",
+   "original_px": [
+    4816,
+    3773
+   ],
+   "local_px": [
+    2560,
+    2006
+   ],
+   "sha256": "8b61bf322c731dc833971267eee40b55d69a6c18df1a21313905a5429e20f5b5",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2023-10-17 14:20:37",
+   "camera_model": "DC-G91",
+   "actual_focal_exif": "200/10",
+   "equivalent_35_mm_exif": "40",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c05.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c06",
+   "path": "reference/front/c06.jpg",
+   "caption": "南正面广角，接近中心略向东",
+   "orientation": "近南正面",
+   "observed_features": "可辨中央瓦列与鬼瓦位置，山门中央三户、广场前景。",
+   "title": "Nandaimon Gate @ Todai-ji Temple @ Nara (13324414845).jpg",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nandaimon_Gate_@_Todai-ji_Temple_@_Nara_(13324414845).jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nandaimon_Gate_%40_Todai-ji_Temple_%40_Nara_%2813324414845%29.jpg",
+   "original_px": [
+    3968,
+    2976
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "f5f97d62d2a0c416e52c2aa516d5e18f367f77d93913ee43d0239bcc991c4616",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2014-03-18 09:13",
+   "camera_model": "XZ-2            ",
+   "actual_focal_exif": "60/10",
+   "equivalent_35_mm_exif": "28",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c06.json",
+   "status": "弱约束正面照片；轴线、屋顶和一排柱脚不支持独立全姿态精度",
+   "metric_reliable": false
+  },
+  {
+   "id": "c07",
+   "path": "reference/oblique/c07.jpg",
+   "caption": "南面近距离向东端观察",
+   "orientation": "南侧斜向",
+   "observed_features": "东南檐角排瓦及插肘木逐层出跳；相机位于南面，取景方向朝东。",
+   "title": "Nandaimon Gate @ Todai-ji Temple @ Nara (13324415835).jpg",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nandaimon_Gate_@_Todai-ji_Temple_@_Nara_(13324415835).jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nandaimon_Gate_%40_Todai-ji_Temple_%40_Nara_%2813324415835%29.jpg",
+   "original_px": [
+    3968,
+    2976
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "8611f08fbde328d539834c477894060928afe48ff7e49c290165ca4c58c7e561",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2014-03-18 09:13",
+   "camera_model": "XZ-2            ",
+   "actual_focal_exif": "60/10",
+   "equivalent_35_mm_exif": "28",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c07.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c08",
+   "path": "reference/back/c08.jpg",
+   "caption": "北面偏东的近景",
+   "orientation": "北偏东",
+   "observed_features": "北面三户开敞后的明暗对比、不同进深的贯和柱脚。",
+   "title": "Todai-ji Temple @ Nara (13324766024).jpg",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Temple_@_Nara_(13324766024).jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Todai-ji_Temple_%40_Nara_%2813324766024%29.jpg",
+   "original_px": [
+    3968,
+    2976
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "3bddd7263373405320125948810cc5801cde1b6fb4f5f4729302a389e5bae4bb",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2014-03-18 10:46",
+   "camera_model": "XZ-2            ",
+   "actual_focal_exif": "60/10",
+   "equivalent_35_mm_exif": "28",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c08.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c09",
+   "path": "reference/oblique/c09.jpg",
+   "caption": "由南偏西取景东南角",
+   "orientation": "南偏西",
+   "observed_features": "至少三排列柱的露脚和东端檐角同时可见；可检查雕像所在端间。",
+   "title": "Todaiji17s4592.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Todaiji17s4592.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Todaiji17s4592.jpg",
+   "original_px": [
+    4592,
+    3056
+   ],
+   "local_px": [
+    2560,
+    1704
+   ],
+   "sha256": "a81a03d74ff5373a28a6c56e3b1273728b4ff9f60d02f44fa50304a5bbd01ad6",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2008-07-12",
+   "camera_model": "DSLR-A350",
+   "actual_focal_exif": "160/10",
+   "equivalent_35_mm_exif": "24",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c09.json",
+   "status": "有留出特征点的影像配准；地面眼高和有效焦距有先验",
+   "metric_reliable": true
+  },
+  {
+   "id": "c10",
+   "path": "reference/front/c10.jpg",
+   "caption": "南面完整山门，晴天",
+   "orientation": "正南",
+   "observed_features": "上下檐口、屋脊、中央立面、柱网和石阶，适合全外轮廓检核。",
+   "title": "Todaiji16st3200.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Todaiji16st3200.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Todaiji16st3200.jpg",
+   "original_px": [
+    3200,
+    2130
+   ],
+   "local_px": [
+    2560,
+    1704
+   ],
+   "sha256": "5c162ff752342610f526c99e1d83868013174bfb7fbf5b0a97051b975113d174",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2008-07-12",
+   "camera_model": "DSLR-A350",
+   "actual_focal_exif": "160/10",
+   "equivalent_35_mm_exif": "24",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c10.json",
+   "status": "有留出特征点的影像配准；地面眼高和有效焦距有先验",
+   "metric_reliable": true
+  },
+  {
+   "id": "c11",
+   "path": "reference/interior/c11.jpg",
+   "caption": "由门内向上仰视梁架和逐层贯",
+   "orientation": "门内仰视",
+   "observed_features": "两排柱间梁架呈梯状，横材朝远处逐渐收拢；EXIF约束，具体开间待证。",
+   "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門19.JPG",
+   "author": "Nekosuki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8019.JPG",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8019.JPG",
+   "original_px": [
+    3000,
+    4000
+   ],
+   "local_px": [
+    1920,
+    2560
+   ],
+   "sha256": "76ff820c0addf59ab067822c4de2dde01a3ae8d3a01d7f3c24421a13b934efbb",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2012-01-28 13:04:09",
+   "camera_model": "Canon PowerShot D10",
+   "actual_focal_exif": "6200/1000",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/cameras_revision_c11.json",
+   "status": "EXIF约束下经多张角度试渲染选定，开间层位未证，无精度指标",
+   "metric_reliable": false
+  },
+  {
+   "id": "c12",
+   "path": "reference/components/c12.jpg",
+   "caption": "柱、贯和插肘木交接的转向仰拍",
+   "orientation": "构件近景",
+   "observed_features": "近柱表面、木纹与纵横贯节点、局部木鼻端部；有明显画面滚转。",
+   "title": "Nandaimon - panoramio.jpg",
+   "author": "MAKIKO OMOKAWA",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nandaimon_-_panoramio.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/1/15/Nandaimon_-_panoramio.jpg",
+   "original_px": [
+    4320,
+    3240
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "d76e1a4804a04b4249ea0c7de8cb5aea0c4410f3b676aab5d065699a842dec94",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "Taken on 7 August 2010",
+   "camera_model": "COOLPIX S8000",
+   "actual_focal_exif": "54/10",
+   "equivalent_35_mm_exif": "30",
+   "gps_from_file": [
+    "34.685765",
+    "135.839848"
+   ],
+   "fit": "blender/cameras_revision_c12.json",
+   "status": "EXIF约束下经多张角度试渲染选定，开间层位未证，无精度指标",
+   "metric_reliable": false
+  },
+  {
+   "id": "c13",
+   "path": "reference/roof/c13.jpg",
+   "caption": "北偏东仰拍北侧西段檐与角部",
+   "orientation": "北偏东／下层檐口",
+   "observed_features": "瓦当与檐垂木、六手先的投影次序。位置基于原图GPS，照片下缘无柱脚。",
+   "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門03.JPG",
+   "author": "Nekosuki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8003.JPG",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8003.JPG",
+   "original_px": [
+    4000,
+    3000
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "dffa67e44963df546051bcc49a3375da1dad3aff8d2b06d3d444a7e7e8625a1a",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2013-03-17 16:27:31",
+   "camera_model": "Canon PowerShot D20",
+   "actual_focal_exif": "5000/1000",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "34.686062",
+    "135.839897"
+   ],
+   "fit": "blender/calib/revision/pnp_c13.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c16",
+   "path": "reference/components/c16.jpg",
+   "caption": "北侧两重檐下的多层贯与插肘木",
+   "orientation": "北面／上层构件",
+   "observed_features": "橫贯、出跳关系、陶瓦暗部；北侧中央无南向匾额。",
+   "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門12.JPG",
+   "author": "Nekosuki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8012.JPG",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/3/34/Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8012.JPG",
+   "original_px": [
+    4000,
+    3000
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "1c7a552b91fdf877f6e30fc98a6f05aa4514deeb98028a09c101a68d16391bba",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2012-01-28 13:02:26",
+   "camera_model": "Canon PowerShot D10",
+   "actual_focal_exif": "6200/1000",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c16.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c17",
+   "path": "reference/roof/c17.jpg",
+   "caption": "北侧近轴向东端檐角仰拍",
+   "orientation": "北面近轴／角部",
+   "observed_features": "端柱上的插肘木轮廓与瓦端；与c16同作者相隔19秒，绝对方位和层位仍弱。",
+   "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門14.JPG",
+   "author": "Nekosuki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8014.JPG",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/5/56/Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8014.JPG",
+   "original_px": [
+    4000,
+    3000
+   ],
+   "local_px": [
+    2560,
+    1920
+   ],
+   "sha256": "4b7e24a6b30b68087376433d2c0b56b438e24d89b3d36ec0b3738b76a8f37784",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2012-01-28 13:02:45",
+   "camera_model": "Canon PowerShot D10",
+   "actual_focal_exif": "6200/1000",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c17.json",
+   "status": "局部或弱约束配准；绝对位姿没有独立检核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c18",
+   "path": "reference/oblique/se_panoramio.jpg",
+   "caption": "东南方向的宽幅近景，只见下半部",
+   "orientation": "南偏东／下部斜观",
+   "observed_features": "外排、内排柱脚水平变形，东端门板和石阶；照片平面剪裁未知。",
+   "title": "東大寺 南大門 - panoramio.jpg",
+   "author": "z tanuki",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA_%E5%8D%97%E5%A4%A7%E9%96%80_-_panoramio.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E6%9D%B1%E5%A4%A7%E5%AF%BA_%E5%8D%97%E5%A4%A7%E9%96%80_-_panoramio.jpg",
+   "original_px": [
+    1833,
+    700
+   ],
+   "local_px": [
+    1280,
+    489
+   ],
+   "sha256": "c7109af294608bd1a107ba48f6c6a969f626a9534881fb93dac652c423ba0f36",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "22 September 2007 (original upload date)",
+   "camera_model": "",
+   "actual_focal_exif": "",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "34.685611",
+    "135.840105"
+   ],
+   "fit": "blender/calib/revision/pnp_c18.json",
+   "status": "手工地标拟合，横向裁切和镜头模型未经确认",
+   "metric_reliable": false
+  },
+  {
+   "id": "c19",
+   "path": "reference/back/n_axis.jpg",
+   "caption": "由北侧接近中轴正视山门",
+   "orientation": "近北正面",
+   "observed_features": "六个柱脚、最低可见贯、石阶、两端墙面；左树冠遮挡屋面。",
+   "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門42.JPG",
+   "author": "Nekosuki",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8042.JPG",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8042.JPG",
+   "original_px": [
+    4000,
+    3000
+   ],
+   "local_px": [
+    1920,
+    1440
+   ],
+   "sha256": "e9ce938de0e0d9d4b0d928867571586e460eb5680d7610616b90f41653d3aa6d",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2014-08-21 17:31:23",
+   "camera_model": "Canon PowerShot D20",
+   "actual_focal_exif": "5000/1000",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "34.686492",
+    "135.838787"
+   ],
+   "fit": "blender/calib/revision/pnp_c19.json",
+   "status": "北正面照片人工标点；远处贯和主点缺少复核",
+   "metric_reliable": false
+  },
+  {
+   "id": "c21",
+   "path": "reference/back/c21.jpg",
+   "caption": "北面全景，由较远处近中轴南望",
+   "orientation": "近北正面整景",
+   "observed_features": "双脊、上/下檐和五开间在同一画幅，树枝遮住北面西端檐角，参拜人群挡住部分门槛和柱脚。",
+   "title": "Nara Todai-ji Nandai-mon North Side 2.jpg",
+   "author": "Zairon",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_North_Side_2.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/8/88/Nara_Todai-ji_Nandai-mon_North_Side_2.jpg",
+   "original_px": [
+    5086,
+    3408
+   ],
+   "local_px": [
+    1920,
+    1287
+   ],
+   "sha256": "d928e57fa4b6131c82d4baf98635d36e49227a725c2b0c912570db5b4759c02c",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2023-10-17 14:23:40",
+   "camera_model": "DC-G91",
+   "actual_focal_exif": "140/10",
+   "equivalent_35_mm_exif": "28",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c21.json",
+   "status": "现代北面完整取景，EXIF先验，树木和人群遮挡使部分端点只能估计",
+   "metric_reliable": false
+  },
+  {
+   "id": "c20",
+   "path": "reference/oblique/showa_sw_photo.jpg",
+   "caption": "1930年竣工后由西南朝东北的整景（历史照片）",
+   "orientation": "西南整景，1930年",
+   "observed_features": "西侧妻面与南面同时入画，可检查两层六个檐端和西脊端。中央被松树重度遮挡。",
+   "title": "東大寺南大門史・写真第四〇，竣成後の斜面全景（西南より東北を望む）",
+   "author": "東大寺南大門修理工事事務所 編，1930年4月",
+   "license": "Public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/File:CNTS-00047690090_%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%80%E5%8F%B2_-_%E5%B9%B7(%E5%8F%8A)%E6%98%AD%E5%92%8C%E4%BF%AE%E7%90%86%E8%A6%81%E9%8C%84.pdf#Licensing",
+   "source": "https://commons.wikimedia.org/wiki/File:CNTS-00047690090_%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%80%E5%8F%B2_-_%E5%B9%B7(%E5%8F%8A)%E6%98%AD%E5%92%8C%E4%BF%AE%E7%90%86%E8%A6%81%E9%8C%84.pdf?page=96",
+   "original_asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/CNTS-00047690090_%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%80%E5%8F%B2_-_%E5%B9%B7%28%E5%8F%8A%29%E6%98%AD%E5%92%8C%E4%BF%AE%E7%90%86%E8%A6%81%E9%8C%84.pdf/page96-1280px-thumbnail.pdf.jpg",
+   "original_px": [
+    1280,
+    1795
+   ],
+   "local_px": [
+    1502,
+    1087
+   ],
+   "sha256": "de30ff889f737748b80effc5af4ce6ed493f417a7235823bd2c5e7df5bbc2ecd",
+   "licensed_change": "本页图像逆时针旋转90度，裁去印刷白边、标题和页码。保留原始透视。",
+   "capture_date": "昭和修理竣工后，1930年4月刊行前；具体摄影日未记。",
+   "camera_model": "",
+   "actual_focal_exif": "",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "",
+    ""
+   ],
+   "fit": "blender/calib/revision/pnp_c20.json",
+   "status": "1930年竣工史料的西南整景，档案指明方位；胶片后期、树遮挡和构件端点读数未定",
+   "metric_reliable": false
+  },
+  {
+   "id": "r079",
+   "path": "reference/materials/plaque_zairon.jpg",
+   "caption": "南面匾额近景",
+   "orientation": "南面",
+   "observed_features": "匾额字迹、画框及正面工作色；PNG纹理使用该照片者需保留Zairon及CC BY 4.0。",
+   "title": "Nara Todai-ji Nandai-mon South Side 6.jpg",
+   "author": "Zairon",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_South_Side_6.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nara_Todai-ji_Nandai-mon_South_Side_6.jpg",
+   "original_px": [
+    4783,
+    3874
+   ],
+   "local_px": [
+    3840,
+    3110
+   ],
+   "sha256": "538f6e98dda264a861d4073772c40730156a1357ffff9b561510e2c6f92e3042",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2023-10-17 14:20:40",
+   "camera_model": "DC-G91",
+   "actual_focal_exif": "390/10",
+   "equivalent_35_mm_exif": "78",
+   "gps_from_file": [
+    "",
+    ""
+   ]
+  },
+  {
+   "id": "r092",
+   "path": "reference/materials/timber_brackets.jpg",
+   "caption": "通柱与插肘木表面",
+   "orientation": "构件／材质",
+   "observed_features": "柱和贯沿自身轴向的木纹，裂开、灰褐风化与红褐层。",
+   "title": "Todaiji06s3200.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Todaiji06s3200.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Todaiji06s3200.jpg",
+   "original_px": [
+    2592,
+    3872
+   ],
+   "local_px": [
+    1280,
+    1912
+   ],
+   "sha256": "933276ccf427e6a04e38584d8bd043f0c8a4e1515a8b649c33756f43e41ffa96",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "2006-10-21",
+   "camera_model": "DSLR-A100",
+   "actual_focal_exif": "180/10",
+   "equivalent_35_mm_exif": "27",
+   "gps_from_file": [
+    "",
+    ""
+   ]
+  },
+  {
+   "id": "r102",
+   "path": "reference/oblique/sw_panoramio.jpg",
+   "caption": "南偏西局部，望向东端",
+   "orientation": "南偏西",
+   "observed_features": "檐口陶瓦、空隙与多层出跳，不用作绝对控制。",
+   "title": "東大寺 - panoramio.jpg",
+   "author": "くろふね",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA_-_panoramio.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E6%9D%B1%E5%A4%A7%E5%AF%BA_-_panoramio.jpg",
+   "original_px": [
+    4752,
+    3168
+   ],
+   "local_px": [
+    1280,
+    853
+   ],
+   "sha256": "fa73fc72e28768373939c5407310a2c3a1b2f6422569537ed02c39f5f0bd4035",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "Taken on 1 January 2010",
+   "camera_model": "Canon EOS Kiss X3",
+   "actual_focal_exif": "18/1",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "34.685641",
+    "135.839714"
+   ]
+  },
+  {
+   "id": "r103",
+   "path": "reference/oblique/ne_detail.jpg",
+   "caption": "檐角斜视，图载东北GPS离门约百米",
+   "orientation": "楼檐，方位仅供比对",
+   "observed_features": "檐端瓦列、垂木、插肘木，歧义较大的GPS不能代替相机解算。",
+   "title": "東大寺山門 The Gate of Todai-ji Temple - panoramio.jpg",
+   "author": "lienyuan lee",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%B1%B1%E9%96%80_The_Gate_of_Todai-ji_Temple_-_panoramio.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%B1%B1%E9%96%80_The_Gate_of_Todai-ji_Temple_-_panoramio.jpg",
+   "original_px": [
+    2816,
+    2112
+   ],
+   "local_px": [
+    1280,
+    960
+   ],
+   "sha256": "87bb31dc0a0df3f4e1a7085f0191e08c4020cbc62826d6ee698232eb7cf7ccf0",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "Taken on 29 March 2007",
+   "camera_model": "DMC-FX01",
+   "actual_focal_exif": "46/10",
+   "equivalent_35_mm_exif": "28",
+   "gps_from_file": [
+    "34.686485",
+    "135.841036"
+   ]
+  },
+  {
+   "id": "r077",
+   "path": "reference/oblique/se_wide.jpg",
+   "caption": "经重拼的南面宽幅视图",
+   "orientation": "南偏东／拼合",
+   "observed_features": "可作下部表面比对，拼合照片未用于针孔误差。",
+   "title": "ReStitch(28931050) Todaiji Temple , 東大寺 - panoramio.jpg",
+   "author": "z tanuki",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ReStitch(28931050)_Todaiji_Temple_,_%E6%9D%B1%E5%A4%A7%E5%AF%BA_-_panoramio.jpg",
+   "original_asset": "https://upload.wikimedia.org/wikipedia/commons/c/c7/ReStitch%2828931050%29_Todaiji_Temple_%2C_%E6%9D%B1%E5%A4%A7%E5%AF%BA_-_panoramio.jpg",
+   "original_px": [
+    1755,
+    900
+   ],
+   "local_px": [
+    1280,
+    656
+   ],
+   "sha256": "3a2e56ff707be0b8be303e15e4094940a6b303fec01d30cf681bbf1521168996",
+   "licensed_change": "保留取景，缩放至预览分辨率；来源为Commons缩略图或旋转校正后的JPEG编码。对照输出将署名，CC BY-SA照片的改编部分沿用相应许可。",
+   "capture_date": "Taken on 6 November 2009",
+   "camera_model": "",
+   "actual_focal_exif": "",
+   "equivalent_35_mm_exif": "",
+   "gps_from_file": [
+    "34.685635",
+    "135.840017"
+   ]
+  }
+ ],
+ "materials": {
+  "asset_attribution": "Nandaimon reconstruction. Local ornament, wear and surface maps include reconstructed details. The listed credits apply to the corresponding images and their compressed derivatives.",
+  "sources": {
+   "rough_wood": {
+    "title": "Rough Wood",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "page": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "weathered_planks": {
+    "title": "Weathered Planks",
+    "authors": {
+     "Dario Barresi": "Processing",
+     "Dimitrios Savva": "Photography"
+    },
+    "page": "https://polyhaven.com/a/weathered_planks",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "wood_peeling_paint_weathered": {
+    "title": "Wood Peeling Paint Weathered",
+    "authors": {
+     "Rob Tuytel": "Processing",
+     "Dimitrios Savva": "Photography"
+    },
+    "page": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "white_plaster_02": {
+    "title": "White Plaster 02",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "page": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "gravel": {
+    "title": "Gravel",
+    "authors": {
+     "Dimitrios Savva": "All"
+    },
+    "page": "https://polyhaven.com/a/gravel",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "rusty_metal_04": {
+    "title": "Rusty Metal 04",
+    "authors": {
+     "Amal Kumar": "All"
+    },
+    "page": "https://polyhaven.com/a/rusty_metal_04",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "granite_tile_04": {
+    "title": "Granite Tile 04",
+    "authors": {
+     "Amal Kumar": "All"
+    },
+    "page": "https://polyhaven.com/a/granite_tile_04",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "ceramic_roof_01": {
+    "title": "Ceramic Roof 01",
+    "authors": {
+     "Rob Tuytel": "All"
+    },
+    "page": "https://polyhaven.com/a/ceramic_roof_01",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "overcast_soil": {
+    "title": "Overcast Soil",
+    "authors": {
+     "Sergej Majboroda": "Photography"
+    },
+    "page": "https://polyhaven.com/a/overcast_soil",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license"
+   },
+   "pine_crosscut": {
+    "title": "Pine trunk cross-section, #788930",
+    "authors": {
+     "PxHere": "photographer uncredited"
+    },
+    "page": "https://pxhere.com/en/photo/788930",
+    "license": "CC0-1.0",
+    "license_page": "https://pxhere.com/en/photo/788930"
+   },
+   "nandaimon_pigment": {
+    "title": "Todai-ji Nandai-mon National Treasure 国宝東大寺南大門12.JPG",
+    "authors": {
+     "Nekosuki": "Photography"
+    },
+    "page": "https://commons.wikimedia.org/wiki/File:Todai-ji_Nandai-mon_National_Treasure_%E5%9B%BD%E5%AE%9D%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%8D%97%E5%A4%A7%E9%96%8012.JPG",
+    "license": "CC-BY-SA-4.0",
+    "license_page": "https://creativecommons.org/licenses/by-sa/4.0/"
+   }
+  },
+  "materials": {
+   "wood_grey": {
+    "license": "CC0-1.0",
+    "sources": [
+     "rough_wood",
+     "weathered_planks"
+    ],
+    "changes": "Rotated full scans so U follows the grain, sampled across registered PBR channels, fitted linear mean colour and added finer splits and pore occlusion."
+   },
+   "wood_col": {
+    "license": "CC0-1.0",
+    "sources": [
+     "rough_wood",
+     "weathered_planks",
+     "wood_peeling_paint_weathered"
+    ],
+    "changes": "Photographed timber grain with per-shaft vertex tints. Intensity differences between the six south-facing shoulders are fitted from C10. A single protected interior shoulder is reconstructed from C12 with provisional bay and orientation; surface wear locations are approximate."
+   },
+   "wood_red": {
+    "license": "CC-BY-SA-4.0",
+    "sources": [
+     "rough_wood",
+     "weathered_planks",
+     "wood_peeling_paint_weathered",
+     "nandaimon_pigment"
+    ],
+    "changes": "Three exposed tie faces in Nekosuki’s photograph were rectified. Red-to-green chroma was converted to a residual pigment mask and combined with photographed wood and flaking-coating analogues. Selective chroma refinement preserves linear luminance and was checked against C09/C10/C12 photographs in a fixed-light Cycles comparison. Pigment placement outside the sampled faces is approximate. Maps and transcoded versions carry CC BY-SA 4.0."
+   },
+   "board": {
+    "license": "CC0-1.0",
+    "sources": [
+     "rough_wood",
+     "weathered_planks"
+    ],
+    "changes": "Grain orientation and UV phase varied by panel. Photographed wood reflectance was rebalanced for darker aged boards."
+   },
+   "wood_end": {
+    "license": "CC0-1.0",
+    "sources": [
+     "pine_crosscut"
+    ],
+    "changes": "Cropped the central sawn face, removed background, partly levelled lighting and retinted. Height, occlusion, roughness and normal are image-derived."
+   },
+   "tile": {
+    "license": "CC0-1.0",
+    "sources": [
+     "ceramic_roof_01"
+    ],
+    "changes": "Cropped a single fired ceramic face, removed masonry seams, softened surface relief and rebalanced colour to the smoked gray roof."
+   },
+   "stone": {
+    "license": "CC0-1.0",
+    "sources": [
+     "granite_tile_04"
+    ],
+    "changes": "Cropped the interior of a granite tile, removed joints and adjusted shade, roughness and scale for the model."
+   },
+   "iron": {
+    "license": "CC0-1.0",
+    "sources": [
+     "rusty_metal_04"
+    ],
+    "changes": "Darkened the metal substrate, reduced heavy rust and retained localized corrosion and metalness from the capture."
+   },
+   "plaster": {
+    "license": "CC0-1.0",
+    "sources": [
+     "white_plaster_02"
+    ],
+    "changes": "Retained photographed plaster structure, adjusted tint against three visible C16 wall patches and limited roughness."
+   },
+   "ground": {
+    "license": "CC0-1.0",
+    "sources": [
+     "gravel"
+    ],
+    "changes": "Rebalanced photographic gravel reflectance, roughness, height and normal maps. The diffuse mean was raised after the sunny C09/C10 clear-approach samples showed the pilot ground too dark relative to the stairs; interior/architectural materials and geometry were held fixed."
+   },
+   "environment": {
+    "license": "CC0-1.0",
+    "sources": [
+     "overcast_soil"
+    ],
+    "changes": "Unmodified 1K EXR capture of an overcast landscape. The site and sky are lighting analogues."
+   }
+  }
+ },
+ "plaqueAndLantern": "## 南面匾额\n\n南大门南面的「大華嚴寺」四字、绿边、红线和金色边饰取自 Zairon 的实地照片 *Nara Todai-ji Nandai-mon South Side 6.jpg*，按 CC BY 4.0 使用。图像经过裁切、四边校正，以及对匾面大尺度照度梯度的补偿。匾背和被横木遮挡的上缘采用简化截面。雕刻深度和原漆的反射率未做实测。\n\n照片文件与授权：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_South_Side_6.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。\n\n两盏南面提灯的正面菊纹取自同一作者的 *Nara Todai-ji Nandai-mon South Side 5.jpg*（CC BY 4.0）。提取深色纹样后反投影至曲面。纸张背面、骨条间距及灯罩进深为估计值。菊纹在纹理中只置于照片可辨的一面。[原始照片](https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Nandai-mon_South_Side_5.jpg)。\n",
+ "interactionReferences": [
+  {
+   "repository": "https://github.com/kustcl/threejs-procedural-teardown",
+   "licenseAndUse": "MIT; procedural teardown with independent parts."
+  },
+  {
+   "repository": "https://github.com/luisxavierxd/exploded-view",
+   "licenseAndUse": "MIT; radial exploded view."
+  },
+  {
+   "repository": "https://github.com/Shawloong-M/twinlab-3d",
+   "licenseAndUse": "README specifies MIT for code, CC BY-SA 2.1 JP for anatomy data; unrelated anatomy excluded."
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "c01",
+    "role": "南正面轴线，阴天，松树遮挡两端",
+    "width": 1050,
+    "height": 699,
+    "landmark_registration_supports_image_metrics": true,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "相机由可见控制点拟合，另留特征核查",
+    "silhouette": {
+      "accepted_column_samples": 453,
+      "candidate_column_samples": 453,
+      "rmse_px": 1.59,
+      "nrmse_image_diagonal_pct": 0.126,
+      "mean_signed_dy_px": 1.0,
+      "median_abs_px": 1.0
+    },
+    "appearance": {
+      "timber": {
+        "sampled_pixels": 7931,
+        "photo_median_srgb": [
+          24,
+          17,
+          14
+        ],
+        "render_median_srgb": [
+          17,
+          12,
+          9
+        ]
+      },
+      "column": {
+        "sampled_pixels": 902,
+        "photo_median_srgb": [
+          17,
+          15,
+          13
+        ],
+        "render_median_srgb": [
+          21,
+          18,
+          16
+        ]
+      },
+      "plaster": {
+        "sampled_pixels": 8041,
+        "photo_median_srgb": [
+          17,
+          12,
+          9
+        ],
+        "render_median_srgb": [
+          23,
+          20,
+          17
+        ]
+      },
+      "roof tile": {
+        "sampled_pixels": 25083,
+        "photo_median_srgb": [
+          29,
+          30,
+          31
+        ],
+        "render_median_srgb": [
+          17,
+          17,
+          18
+        ]
+      }
+    },
+    "composition": [
+      "Photos of Japan",
+      "CC0"
+    ],
+    "visual_observations": {
+      "outline": "松枝挡住两端，中央脊线、上檐与下檐仍可分开辨认。轮廓量化只取无枝叶遮挡的区段。",
+      "structure": "中央匾额及三个通道可供定位，柱脚部分被人群遮住。",
+      "surface": "原照为云间亮天空曝光，檐下几乎呈剪影。此图适合检查形体，对木纹和颜料约束很弱。"
+    },
+    "withheld_image_landmarks": {
+      "holdout_n": 3,
+      "holdout_rms_px": 5.7822177793577385,
+      "holdout_normalized_percent": 0.3577841335395941,
+      "W": 1345,
+      "H": 896
+    }
+  },
+  {
+    "id": "c02",
+    "role": "北侧全立面，近北轴、西侧略近",
+    "width": 1050,
+    "height": 699,
+    "landmark_registration_supports_image_metrics": true,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "相机由可见控制点拟合，另留特征核查",
+    "silhouette": {
+      "accepted_column_samples": 452,
+      "candidate_column_samples": 452,
+      "rmse_px": 2.47,
+      "nrmse_image_diagonal_pct": 0.196,
+      "mean_signed_dy_px": 1.99,
+      "median_abs_px": 2.0
+    },
+    "appearance": {
+      "timber": {
+        "sampled_pixels": 34807,
+        "photo_median_srgb": [
+          23,
+          20,
+          15
+        ],
+        "render_median_srgb": [
+          25,
+          17,
+          12
+        ]
+      },
+      "column": {
+        "sampled_pixels": 7567,
+        "photo_median_srgb": [
+          12,
+          11,
+          10
+        ],
+        "render_median_srgb": [
+          22,
+          17,
+          13
+        ]
+      },
+      "plaster": {
+        "sampled_pixels": 30328,
+        "photo_median_srgb": [
+          16,
+          14,
+          11
+        ],
+        "render_median_srgb": [
+          25,
+          21,
+          17
+        ]
+      },
+      "roof tile": {
+        "sampled_pixels": 30068,
+        "photo_median_srgb": [
+          19,
+          19,
+          16
+        ],
+        "render_median_srgb": [
+          13,
+          12,
+          11
+        ]
+      }
+    },
+    "composition": [
+      "Photos of Japan",
+      "CC0"
+    ],
+    "visual_observations": {
+      "outline": "上、下檐由左向右向上倾斜，右端和左侧低檐被树遮挡。可见中央脊线与模型相近。",
+      "structure": "北面无中央南向匾额，近柱与远排最低贯可见，端间和柱脚受到遮挡。",
+      "surface": "摄影者为蓝天曝光，檐下较暗。天空和林木的真实反照没有在现场测量。"
+    },
+    "withheld_image_landmarks": {
+      "holdout_n": 3,
+      "holdout_rms_px": 10.390187161229276,
+      "holdout_normalized_percent": 0.6429097368255036,
+      "W": 1345,
+      "H": 896
+    }
+  },
+  {
+    "id": "c04",
+    "role": "南正面远景，仪式人群遮住柱脚",
+    "width": 1050,
+    "height": 880,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Zairon",
+      "CC BY 4.0"
+    ],
+    "visual_observations": {
+      "outline": "上层瓦面、中央脊线和下檐可辨，左右转角藏在树中。",
+      "structure": "仪式现场的临时立杆、垂幕和人群盖住门槛及通道，无法从这张照片数出完整柱列。",
+      "surface": "实景瓦面的反光更蓝，横贯残朱更突出。当天树影、天空及相机处理都影响这组颜色。"
+    }
+  },
+  {
+    "id": "c05",
+    "role": "南正面裁切，仪式、人群及匾额",
+    "width": 1050,
+    "height": 823,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Zairon",
+      "CC BY 4.0"
+    ],
+    "visual_observations": {
+      "outline": "靠近南面的画幅保留两道屋面中段和脊端，裁掉了两侧完整出檐。",
+      "structure": "能逐层比较中央匾额周围的横贯，照片下方是仪式垂幕，模型呈现常设通道。",
+      "surface": "照片中檐板边缘显出断续的红和灰白。模型能见残漆，但层间色差、锐利边界仍有差距。"
+    }
+  },
+  {
+    "id": "c06",
+    "role": "南正面广角，接近中心略向东",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Guilhem Vellut from Annecy, France",
+      "CC BY 2.0"
+    ],
+    "visual_observations": {
+      "outline": "上脊与两层檐角间的开口可见，照片右端树枝和超广角边缘限制了读数。",
+      "structure": "中央三户及端间灯具与模型对应，走近中的游客、鹿和地面透视影响下部对齐。",
+      "surface": "广角原照保留了明亮前场和暗檐，模型表面比林荫下的实木均匀。"
+    }
+  },
+  {
+    "id": "c07",
+    "role": "南面近距离向东端观察",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Guilhem Vellut from Annecy, France",
+      "CC BY 2.0"
+    ],
+    "visual_observations": {
+      "outline": "东端两层檐的连续曲线在画面右边显露，西端已在画外。",
+      "structure": "斜望能看到灯具、端间板壁、三户中可见的通道和向外伸出的各层木鼻。局部重叠使单个木端难以逐件计数。",
+      "surface": "照片近柱脚偏暖，远侧板壁更深。模型表现主要分区，逐块木板的明暗仍未一一对应。"
+    }
+  },
+  {
+    "id": "c08",
+    "role": "北面偏东的近景",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Guilhem Vellut from Annecy, France",
+      "CC BY 2.0"
+    ],
+    "visual_observations": {
+      "outline": "平视近景裁掉正脊和外檐角，可对照的仅有近侧横向檐线。",
+      "structure": "北面端间、柱列纵深、横贯和三条通路清楚。围栏和远排柱在两幅画面中的遮挡量不同。",
+      "surface": "照片中数根柱肩有醒目的银白斑，横材带断续朱色。北面各柱的磨损仍缺逐件测绘。"
+    }
+  },
+  {
+    "id": "c09",
+    "role": "由南偏西取景东南角",
+    "width": 1050,
+    "height": 699,
+    "landmark_registration_supports_image_metrics": true,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "相机由可见控制点拟合，另留特征核查",
+    "silhouette": {
+      "accepted_column_samples": 264,
+      "candidate_column_samples": 264,
+      "rmse_px": 6.44,
+      "nrmse_image_diagonal_pct": 0.511,
+      "mean_signed_dy_px": -5.94,
+      "median_abs_px": 6.0
+    },
+    "appearance": {
+      "timber": {
+        "sampled_pixels": 108376,
+        "photo_median_srgb": [
+          75,
+          46,
+          33
+        ],
+        "render_median_srgb": [
+          58,
+          42,
+          32
+        ]
+      },
+      "column": {
+        "sampled_pixels": 38400,
+        "photo_median_srgb": [
+          44,
+          33,
+          28
+        ],
+        "render_median_srgb": [
+          58,
+          47,
+          40
+        ]
+      },
+      "plaster": {
+        "sampled_pixels": 45217,
+        "photo_median_srgb": [
+          74,
+          55,
+          39
+        ],
+        "render_median_srgb": [
+          65,
+          56,
+          46
+        ]
+      },
+      "roof tile": {
+        "sampled_pixels": 21163,
+        "photo_median_srgb": [
+          102,
+          75,
+          57
+        ],
+        "render_median_srgb": [
+          50,
+          47,
+          44
+        ]
+      }
+    },
+    "composition": [
+      "663highland",
+      "CC BY 2.5"
+    ],
+    "visual_observations": {
+      "outline": "现代南偏西近景同时保留两层檐的外端和局部上脊。轮廓误差来自无遮挡的天空交线。",
+      "structure": "外排与内排柱、东端墙板、灯具和石阶能在同一图上对照。端间内的文物缺少合格扫描资产。",
+      "surface": "晴天照片中的木鼻和贯有暖红边线，模型仍低估个别处的色差，前场与檐下反差也不同。"
+    },
+    "withheld_image_landmarks": {
+      "holdout_n": 2,
+      "holdout_rms_px": 5.719605781006697,
+      "holdout_normalized_percent": 0.3539099142635263,
+      "W": 1345,
+      "H": 896
+    }
+  },
+  {
+    "id": "c10",
+    "role": "南面完整山门，晴天",
+    "width": 1050,
+    "height": 699,
+    "landmark_registration_supports_image_metrics": true,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "相机由可见控制点拟合，另留特征核查",
+    "silhouette": {
+      "accepted_column_samples": 559,
+      "candidate_column_samples": 599,
+      "rmse_px": 8.19,
+      "nrmse_image_diagonal_pct": 0.649,
+      "mean_signed_dy_px": 4.17,
+      "median_abs_px": 8.0
+    },
+    "appearance": {
+      "timber": {
+        "sampled_pixels": 56329,
+        "photo_median_srgb": [
+          61,
+          47,
+          40
+        ],
+        "render_median_srgb": [
+          61,
+          44,
+          35
+        ]
+      },
+      "column": {
+        "sampled_pixels": 18061,
+        "photo_median_srgb": [
+          53,
+          47,
+          39
+        ],
+        "render_median_srgb": [
+          64,
+          53,
+          45
+        ]
+      },
+      "plaster": {
+        "sampled_pixels": 27839,
+        "photo_median_srgb": [
+          73,
+          61,
+          47
+        ],
+        "render_median_srgb": [
+          69,
+          61,
+          50
+        ]
+      },
+      "roof tile": {
+        "sampled_pixels": 34109,
+        "photo_median_srgb": [
+          81,
+          79,
+          75
+        ],
+        "render_median_srgb": [
+          50,
+          49,
+          46
+        ]
+      }
+    },
+    "composition": [
+      "663highland",
+      "CC BY 2.5"
+    ],
+    "visual_observations": {
+      "outline": "两端檐角、正脊与双檐均入画。初版相机太近，上檐挡住屋脊，重标后轮廓仍有局部偏移。",
+      "structure": "五间、三户、中央匾额、两盏灯、柱脚与石阶能独立检查，游人遮住部分门槛。",
+      "surface": "比较同一阳光方向下的深檐、明亮柱面和地面回光。实木的局部红漆边界和木柱白化比模型更复杂。"
+    },
+    "withheld_image_landmarks": {
+      "holdout_n": 3,
+      "holdout_rms_px": 7.660258128925532,
+      "holdout_normalized_percent": 0.47399093599198194,
+      "W": 1345,
+      "H": 896
+    }
+  },
+  {
+    "id": "c11",
+    "role": "由门内向上仰视梁架和逐层贯",
+    "width": 788,
+    "height": 1050,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "依据透视作方位比对，部位未独立定位",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Nekosuki",
+      "CC BY-SA 4.0"
+    ],
+    "visual_observations": {
+      "outline": "门内竖幅只包含仰视构架，外屋顶的曲线不在照片里。",
+      "structure": "两排贯和柱轴产生梯状收束，新镜头较旧版更接近照片。具体开间及远处哪一道贯仍有歧义。",
+      "surface": "原照片的柱边有发白纤维与散落朱漆，渲染在相同部位仍较褐，图像亮部散射未完全重现。"
+    }
+  },
+  {
+    "id": "c12",
+    "role": "柱、贯和插肘木交接的转向仰拍",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "依据透视作方位比对，部位未独立定位",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "MAKIKO OMOKAWA",
+      "CC BY-SA 3.0"
+    ],
+    "visual_observations": {
+      "outline": "画面侧滚约 80°，只能看到局部构件和围护。",
+      "structure": "近柱穿贯与另一列柱、深处栏网和壁面的相对方向能比对，绝对柱号由重复结构推断。",
+      "surface": "真实交接处存在强烈银白、掉漆和裂纹。模型出现局部露木与残朱，但银白亮度偏低，部分横材朱色偏强。每条裂缝的位置仍未验证。"
+    }
+  },
+  {
+    "id": "c13",
+    "role": "北偏东仰拍北侧西段檐与角部",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Nekosuki",
+      "CC BY-SA 4.0"
+    ],
+    "visual_observations": {
+      "outline": "北偏东仰拍保留西端两层檐角、瓦端线和密排垂木。镜头未涵盖柱脚。",
+      "structure": "斜看时可辨逐层出挑和穿柱贯，个别斗与木鼻互相遮挡。模型层间水平亮面较连续。",
+      "surface": "照片的近端朱线、白化柱肩和瓦唇比渲染更鲜明，木鼻表面的局部风化仍缺测量。"
+    }
+  },
+  {
+    "id": "c16",
+    "role": "北侧两重檐下的多层贯与插肘木",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Nekosuki",
+      "CC BY-SA 4.0"
+    ],
+    "visual_observations": {
+      "outline": "上、下檐中段和上层斗栱正面同时入画，照片裁掉了两侧屋角。",
+      "structure": "各层贯和支承的顺序可看出，实景横贯后方的深色空档比模型更明显。",
+      "surface": "真实横材呈红、白、深褐相间，模型中上部木材偏整齐。北面个别柱肩银白斑尚未单独定位。"
+    }
+  },
+  {
+    "id": "c17",
+    "role": "北侧近轴向东端檐角仰拍",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Nekosuki",
+      "CC BY-SA 4.0"
+    ],
+    "visual_observations": {
+      "outline": "近北面向一端仰看，可比较转角唇部以及上下檐的相交角度。此取景只约束一个角。",
+      "structure": "端柱上方木构的前后叠置可辨，模型最外层木鼻的投影较厚，具体原因兼有相机与几何的不确定性。",
+      "surface": "照片可见瓦端发白、朱漆横线和很暗的檐底，模型局部反差仍弱。"
+    }
+  },
+  {
+    "id": "c18",
+    "role": "东南方向的宽幅近景，只见下半部",
+    "width": 1050,
+    "height": 401,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "z tanuki",
+      "CC BY 3.0"
+    ],
+    "visual_observations": {
+      "outline": "东南方向的宽幅图只保留下半座，完全无法判断屋脊和两层屋面的比例。",
+      "structure": "可检查南面端间板壁、灯具、内外柱排和石阶的相对位置。远端墙及灯在模型中占画幅的比例仍有偏差。",
+      "surface": "实景的柱脚有橙褐色调，板墙因风化而逐板变色。模型的色差较均匀。"
+    }
+  },
+  {
+    "id": "c19",
+    "role": "由北侧接近中轴正视山门",
+    "width": 1050,
+    "height": 788,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Nekosuki",
+      "CC BY-SA 4.0"
+    ],
+    "visual_observations": {
+      "outline": "北面松冠遮住左脊和近半个屋面，右侧上下檐和中央可见。",
+      "structure": "六根外柱及三户的开敞顺序可见，照片右边的外柱与背景树重叠。",
+      "surface": "林荫照片中木材带暖红和银灰，模型北面深檐木材的颜色变化较弱。"
+    }
+  },
+  {
+    "id": "c21",
+    "role": "北面全景，由较远处近中轴南望",
+    "width": 1050,
+    "height": 703,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "Zairon",
+      "CC BY 4.0"
+    ],
+    "visual_observations": {
+      "outline": "现代北面远景含双檐、上脊和两个脊端，树枝挡住部分角部，柱网中轴约在正北。",
+      "structure": "端间、五间和三户轮廓可见，仪式现场的垂幕和游客遮住门槛。这样远的机位不能验证内部连接。",
+      "surface": "蓝天和林荫共同影响真实瓦面、柱身的色温，檐下个体木材的颜色未逐件标定。"
+    }
+  },
+  {
+    "id": "c20",
+    "role": "1930年竣工后由西南朝东北的整景（历史照片）",
+    "width": 1050,
+    "height": 760,
+    "landmark_registration_supports_image_metrics": false,
+    "camera_pose_survey_verified": false,
+    "comparison_class": "估计机位，独立控制不足",
+    "silhouette": null,
+    "appearance": {},
+    "composition": [
+      "東大寺南大門修理工事事務所 編，1930年4月",
+      "Public domain"
+    ],
+    "visual_observations": {
+      "outline": "1930 年西南整景能辨西侧妻面、两层檐端和西脊端，照片中央被松树遮住。",
+      "structure": "档案明确记载摄影方位。黑白底片与树遮挡使柱间及具体构件位置只能定性检查。",
+      "surface": "历史黑白影像不能检验今日朱漆、瓦色或木材材质，现代居中匾额和常设灯具按现代照片建模。"
+    }
+  }
+]
